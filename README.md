@@ -74,3 +74,9 @@ Project Lead 5:
 
 https://colab.research.google.com/drive/1CTaS-4-meGy9c5IDLr3W3zI3j7qGLaKX#scrollTo=lUs2bdJPq725
 
+
+
+project Lead 6: 
+
+Gene Expression Data Analysis Using Python
+
